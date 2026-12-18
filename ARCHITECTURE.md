@@ -15,7 +15,7 @@ flowchart LR
     end
 
     subgraph Vercel
-        CDN["Static hosting + SPA rewrites<br/>tq.nachiketpatil.me"]
+        CDN["Static hosting + SPA rewrites<br/>tq.nachiketpatil.in"]
     end
 
     subgraph Render
@@ -285,7 +285,7 @@ The UI warns about conflicts, the timetable rejects overlapping slots within a s
 
 ### 4.12 Vercel for the frontend, Render for the API
 
-**Choice:** static SPA on Vercel with a custom domain (`tq.nachiketpatil.me`). The Express API runs as a Render web service, defined in `render.yaml`.
+**Choice:** static SPA on Vercel with a custom domain (`tq.nachiketpatil.in`). The Express API runs as a Render web service, defined in `render.yaml`.
 
 **Why:**
 - Vercel is built for static frontends: global CDN, automatic HTTPS for the custom domain, preview deployments, and `vercel.json` rewrites so URLs like `/admin/dashboard` work when refreshed.
